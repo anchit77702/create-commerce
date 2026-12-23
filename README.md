@@ -1,5 +1,7 @@
 # Create: Commerce
 
+[Tagged release: v0.2.1-alpha](https://github.com/anchit77702/create-commerce/releases/tag/v0.2.1-alpha) — Download the original compiled mod JAR or tagged source archive. The JAR is an alpha build.
+
 A survival-first commerce expansion for Create, bringing player-operated shops, physical land claims, stock management, and a currency economy into Minecraft.
 
 **Version:** 0.2.1-alpha | **Minecraft:** 1.21.1 | **NeoForge:** 21.1.265 | **Create:** 6.0.10 | **Java:** 21
