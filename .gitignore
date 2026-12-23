@@ -1,0 +1,17 @@
+.gradle/
+build/
+runs/
+.idea/
+*.iml
+.DS_Store
+
+# Generated binaries and local settings
+release/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx

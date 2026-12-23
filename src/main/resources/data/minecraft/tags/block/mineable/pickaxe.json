@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "create_commerce:civium_ore",
+    "create_commerce:land_surveyor",
+    "create_commerce:land_normaliser",
+    "create_commerce:shop_block",
+    "create_commerce:display_table",
+    "create_commerce:civium_chest"
+  ]
+}

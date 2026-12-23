@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "PSP",
+    " P "
+  ],
+  "key": {
+    "A": {
+      "item": "create_commerce:civium_alloy"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "create_commerce:display_table",
+    "count": 1
+  }
+}

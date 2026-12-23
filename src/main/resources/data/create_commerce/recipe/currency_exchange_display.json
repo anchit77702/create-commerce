@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CAC",
+    " R ",
+    "CAC"
+  ],
+  "key": {
+    "C": {
+      "item": "create_commerce:civium_alloy"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "R": {
+      "item": "minecraft:comparator"
+    }
+  },
+  "result": {
+    "id": "create_commerce:currency_exchange_display",
+    "count": 1
+  }
+}

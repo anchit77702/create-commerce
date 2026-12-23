@@ -1,0 +1,20 @@
+{
+  "block.create_commerce.civium_ore": "Civium Ore",
+  "block.create_commerce.land_surveyor": "Commercial Land Surveyor",
+  "block.create_commerce.land_normaliser": "Land Normaliser",
+  "block.create_commerce.shop_block": "Shop Block",
+  "block.create_commerce.display_table": "Display Table",
+  "block.create_commerce.civium_chest": "Civium Chest",
+  "item.create_commerce.civium_alloy": "Civium Alloy",
+  "item.create_commerce.civium_nugget": "Civium Nugget",
+  "item.create_commerce.surveying_rod": "Civium Surveying Rod",
+  "item.create_commerce.shop_management_tool": "Shop Management Tool",
+  "container.create_commerce.civium_chest": "Civium Stock Chest",
+  "item.create_commerce.shopping_clipboard": "Shopping Clipboard",
+  "block.create_commerce.currency_exchange_display": "Currency Exchange ATM",
+  "item.create_commerce.currency_exchange_display": "Currency Exchange ATM",
+  "item.create_commerce.commerce_coin": "Commerce Coin",
+  "container.create_commerce.shop_payment_output": "Shop Payment Output",
+  "block.create_commerce.customer_collection_point": "Customer Collection Point",
+  "item.create_commerce.customer_collection_point": "Customer Collection Point"
+}

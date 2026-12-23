@@ -1,0 +1,13 @@
+Create: Commerce v0.2.1-alpha
+Minecraft 1.21.1 | NeoForge 21.1.265 | Create 6.0.10
+
+Build requirements: Java 21 and internet access for Gradle/dependency resolution.
+
+Windows: run build.bat
+Linux/macOS: run ./build.sh
+
+Expected output: release/create_commerce-0.2.1-alpha.jar
+
+Install by removing older Create: Commerce JARs from the mods folder, copying the generated JAR into mods, and launching the matching Minecraft/NeoForge/Create profile. Test in a world backup first.
+
+For v0.2.1, place one Customer Collection Point inside each shop's configured boundary before accepting new orders. Existing v0.2.0 customer collections can still be collected using `/commerce collect` at the Shop Block.

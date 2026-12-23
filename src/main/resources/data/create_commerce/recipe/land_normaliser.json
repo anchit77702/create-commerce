@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CBC",
+    "RTR",
+    "CBC"
+  ],
+  "key": {
+    "C": {
+      "item": "create_commerce:civium_alloy"
+    },
+    "B": {
+      "item": "create:brass_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "T": {
+      "item": "minecraft:crafting_table"
+    }
+  },
+  "result": {
+    "id": "create_commerce:land_normaliser",
+    "count": 1
+  }
+}

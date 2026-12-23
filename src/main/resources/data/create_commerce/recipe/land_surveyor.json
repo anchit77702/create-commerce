@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CRC",
+    "ATA",
+    "CRC"
+  ],
+  "key": {
+    "C": {
+      "item": "create_commerce:civium_alloy"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "T": {
+      "item": "minecraft:crafting_table"
+    }
+  },
+  "result": {
+    "id": "create_commerce:land_surveyor",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CRC",
+    "ABA",
+    "CRC"
+  ],
+  "key": {
+    "C": {
+      "item": "create_commerce:civium_alloy"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "B": {
+      "item": "minecraft:chest"
+    }
+  },
+  "result": {
+    "id": "create_commerce:shop_block",
+    "count": 1
+  }
+}

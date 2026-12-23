@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "create_commerce:civium_alloy"
+    }
+  ],
+  "result": {
+    "id": "create_commerce:civium_nugget",
+    "count": 9
+  }
+}
